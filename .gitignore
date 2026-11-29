@@ -74,3 +74,5 @@ coverage
 *.md
 !README.md
 !readme.md
+
+backend/verihire.db
