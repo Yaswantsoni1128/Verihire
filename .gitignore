@@ -74,3 +74,14 @@ coverage
 *.md
 !README.md
 !readme.md
+
+*.db
+/backend/*.db
+/backend/*.sqlite3
+/backend/*.json
+/backend/*.csv
+/backend/*.xlsx
+/backend/*.xls
+/backend/*.jsonl
+
+backend/verihire.db
