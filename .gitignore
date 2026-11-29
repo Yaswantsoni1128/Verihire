@@ -59,6 +59,12 @@ htmlcov/
 uploads/
 temp/
 
+# Local SQLite database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
 # Environment variables
 .env
 .env.local

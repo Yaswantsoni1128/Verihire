@@ -28,7 +28,7 @@ export function Layout() {
     <div className='flex min-h-screen flex-col bg-[var(--background)]'>
       <TopNav />
       <main className='flex-1 pt-16 pb-10'>
-        {user && !user.is_verified && (
+        {/* {user && !user.is_verified && (
           <div className='border-b border-[var(--border)] bg-[var(--primary-tint)] px-4 py-3 sm:px-6'>
             <div className='mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3'>
               <p className='text-sm text-[var(--text-primary)]'>
@@ -39,7 +39,7 @@ export function Layout() {
               </Button>
             </div>
           </div>
-        )}
+        )} */}
         <Outlet />
       </main>
       <SiteFooter />
